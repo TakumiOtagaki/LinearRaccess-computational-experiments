@@ -29,7 +29,7 @@
  ],
  "comparisons": {
   "spearman": "linearraccess_turner1999 against raccess_window_W100 (energy models matched)",
-  "auroc": "high accessibility against windows fully unpaired in the LinearFold MFE structure; LinearRaccess uses Turner 2004 to match LinearFold, Raccess Window uses Turner 1999, so the two AUROCs are not directly comparable"
+  "auroc": "high accessibility against windows LinearFold leaves fully unpaired; reported for LinearRaccess under Turner 2004 (LinearFold's own model) and under Turner 1999, and for Raccess Window under Turner 1999, since the energy model and not the method decides their order"
  },
  "regions": {
   "partition": [

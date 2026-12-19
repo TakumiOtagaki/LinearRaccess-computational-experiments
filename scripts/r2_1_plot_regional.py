@@ -107,7 +107,7 @@ def main() -> int:
     ax1.set_ylim(0.45, 1.0)
     if ax2 is not None:
         ax2.set_ylabel("AUROC (not a measure of accuracy)")
-        ax2.set_title("Consistency with the LinearFold MFE structure", fontsize=10, loc="left")
+        ax2.set_title("Agreement with the LinearFold prediction", fontsize=10, loc="left")
         ax2.set_ylim(0.65, 1.02)
         ax2.plot([], [], "-", color="0.35", lw=2.0, label="LinearRaccess (Turner 2004)")
         ax2.plot([], [], "--", color="0.35", lw=1.6, label="Raccess Window (Turner 1999)")

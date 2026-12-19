@@ -1,6 +1,7 @@
 # SARS-CoV-2: where the base-pair span limit changes accessibility
 
-Supports **Supplementary S7** of the manuscript (Figure S4, Table S7) and the
+Supports **Supplementary S7** of the manuscript (Figure S4, Table S7, Table S8,
+and the sensitivity check on non-overlapping windows) and the
 SARS-CoV-2 paragraph at the end of Results §3.5.
 
 LinearRaccess imposes no base-pair span limit; Raccess Window does
@@ -16,16 +17,18 @@ method-to-method comparison runs LinearRaccess under Turner 1999 as well.
 The AUROC against LinearFold is reported for LinearRaccess under both models,
 since the energy model and not the method decides their order: under Turner
 2004, LinearFold's own model, LinearRaccess scores above Raccess Window at
-every coding window length, and under Turner 1999 it scores below at every one.
+the four coding window lengths where the AUROC is defined, and under Turner
+1999 it scores below at all four. At *w* = 35 no coding window is unpaired in
+the LinearFold prediction, so no AUROC exists there.
 
 ## Files
 
 | File | Contents |
 |---|---|
-| `summary.tsv` | Table S7: windows, windows LinearFold leaves unpaired, Spearman and both AUROCs per region and *w* (identical to `sars_stratified.tsv`) |
+| `summary.tsv` | windows, windows LinearFold leaves unpaired, median accessibilities and the AUROC, per method, region and *w* (identical to `sars_stratified.tsv`; the Spearman column of Table S7 comes from `sars_stratified_spearman.tsv`) |
 | `sars_stratified.tsv` | the same table including the stem-loop strata |
-| `sars_stratified_spearman.tsv` | Spearman per stratum, with window counts |
-| `sars_span_summary.tsv` | genome-wide ΔΔG distribution per *w* |
+| `sars_stratified_spearman.tsv` | Table S7's Spearman column: per stratum and method pair, with window counts |
+| `sars_span_summary.tsv` | genome-wide per *w*: Spearman, how far ranks move between the methods, and the largest opening-energy difference |
 | `sars_span_top.tsv` | the windows whose rank moves most between the two methods |
 | `sars_summary.tsv` | median accessibility of windows LinearFold leaves unpaired against the rest, per *w* |
 | `sars_top_windows.tsv` | the top-ranked windows per *w*, with region labels |

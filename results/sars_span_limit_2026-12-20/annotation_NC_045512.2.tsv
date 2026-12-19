@@ -1,0 +1,35 @@
+seq_id	start	end	feature	name
+NC_045512.2	1	265	5'UTR	5'UTR
+NC_045512.2	266	805	mat_peptide	leader protein
+NC_045512.2	266	21555	gene	ORF1ab
+NC_045512.2	806	2719	mat_peptide	nsp2
+NC_045512.2	2720	8554	mat_peptide	nsp3
+NC_045512.2	8555	10054	mat_peptide	nsp4
+NC_045512.2	10055	10972	mat_peptide	3C-like proteinase
+NC_045512.2	10973	11842	mat_peptide	nsp6
+NC_045512.2	11843	12091	mat_peptide	nsp7
+NC_045512.2	12092	12685	mat_peptide	nsp8
+NC_045512.2	12686	13024	mat_peptide	nsp9
+NC_045512.2	13025	13441	mat_peptide	nsp10
+NC_045512.2	13442	13480	mat_peptide	nsp11
+NC_045512.2	13442	16236	mat_peptide	RNA-dependent RNA polymerase
+NC_045512.2	13476	13503	stem_loop	Coronavirus frameshifting stimulation element stem-loop 1
+NC_045512.2	13488	13542	stem_loop	Coronavirus frameshifting stimulation element stem-loop 2
+NC_045512.2	16237	18039	mat_peptide	helicase
+NC_045512.2	18040	19620	mat_peptide	3'-to-5' exonuclease
+NC_045512.2	19621	20658	mat_peptide	endoRNAse
+NC_045512.2	20659	21552	mat_peptide	2'-O-ribose methyltransferase
+NC_045512.2	21563	25384	gene	S
+NC_045512.2	25393	26220	gene	ORF3a
+NC_045512.2	26245	26472	gene	E
+NC_045512.2	26523	27191	gene	M
+NC_045512.2	27202	27387	gene	ORF6
+NC_045512.2	27394	27759	gene	ORF7a
+NC_045512.2	27756	27887	gene	ORF7b
+NC_045512.2	27894	28259	gene	ORF8
+NC_045512.2	28274	29533	gene	N
+NC_045512.2	29558	29674	gene	ORF10
+NC_045512.2	29609	29644	stem_loop	Coronavirus 3' UTR pseudoknot stem-loop 1
+NC_045512.2	29629	29657	stem_loop	Coronavirus 3' UTR pseudoknot stem-loop 2
+NC_045512.2	29675	29903	3'UTR	3'UTR
+NC_045512.2	29728	29768	stem_loop	Coronavirus 3' stem-loop II-like motif (s2m)

@@ -1,0 +1,136 @@
+seq_id	method	w	group	rank	start	end	linearfold_accessible	accessibility_prob	opening_energy_kcal_mol	regions
+NC_045512.2	linearraccess_turner1999	1	all	1	3175	3175	1	1.000000e+00	-0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner1999	1	all	2	8870	8870	1	1.000000e+00	-0.000	gene:ORF1ab; mat_peptide:nsp4
+NC_045512.2	linearraccess_turner1999	1	all	3	22643	22643	1	1.000000e+00	-0.000	gene:S
+NC_045512.2	linearraccess_turner1999	1	consistent	1	3175	3175	1	1.000000e+00	-0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner1999	1	consistent	2	8870	8870	1	1.000000e+00	-0.000	gene:ORF1ab; mat_peptide:nsp4
+NC_045512.2	linearraccess_turner1999	1	consistent	3	22643	22643	1	1.000000e+00	-0.000	gene:S
+NC_045512.2	linearraccess_turner1999	1	inconsistent	109	12335	12335	0	9.999981e-01	0.000	gene:ORF1ab; mat_peptide:nsp8
+NC_045512.2	linearraccess_turner1999	1	inconsistent	175	16541	16541	0	9.999954e-01	0.000	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	1	inconsistent	179	17671	17671	0	9.999953e-01	0.000	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	3	all	1	5753	5755	1	9.999999e-01	0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner1999	3	all	2	19459	19461	1	9.999999e-01	0.000	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	linearraccess_turner1999	3	all	3	22803	22805	1	9.999999e-01	0.000	gene:S
+NC_045512.2	linearraccess_turner1999	3	consistent	1	5753	5755	1	9.999999e-01	0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner1999	3	consistent	2	19459	19461	1	9.999999e-01	0.000	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	linearraccess_turner1999	3	consistent	3	22803	22805	1	9.999999e-01	0.000	gene:S
+NC_045512.2	linearraccess_turner1999	3	inconsistent	46	16539	16541	0	9.999875e-01	0.000	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	3	inconsistent	108	8715	8717	0	9.998983e-01	0.000	gene:ORF1ab; mat_peptide:nsp4
+NC_045512.2	linearraccess_turner1999	3	inconsistent	119	16837	16839	0	9.998766e-01	0.000	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	7	all	1	28384	28390	1	9.975645e-01	0.002	gene:N
+NC_045512.2	linearraccess_turner1999	7	all	2	17915	17921	1	9.968825e-01	0.002	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	7	all	3	13774	13780	1	9.968157e-01	0.002	gene:ORF1ab; mat_peptide:RNA-dependent RNA polymerase
+NC_045512.2	linearraccess_turner1999	7	consistent	1	28384	28390	1	9.975645e-01	0.002	gene:N
+NC_045512.2	linearraccess_turner1999	7	consistent	2	17915	17921	1	9.968825e-01	0.002	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	7	consistent	3	13774	13780	1	9.968157e-01	0.002	gene:ORF1ab; mat_peptide:RNA-dependent RNA polymerase
+NC_045512.2	linearraccess_turner1999	7	inconsistent	11	25822	25828	0	9.905601e-01	0.006	gene:ORF3a
+NC_045512.2	linearraccess_turner1999	7	inconsistent	13	25823	25829	0	9.880757e-01	0.007	gene:ORF3a
+NC_045512.2	linearraccess_turner1999	7	inconsistent	30	17654	17660	0	9.702222e-01	0.019	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	10	all	1	23705	23714	1	9.789054e-01	0.013	gene:S
+NC_045512.2	linearraccess_turner1999	10	all	2	23706	23715	1	9.774298e-01	0.014	gene:S
+NC_045512.2	linearraccess_turner1999	10	all	3	23707	23716	1	9.759978e-01	0.015	gene:S
+NC_045512.2	linearraccess_turner1999	10	consistent	1	23705	23714	1	9.789054e-01	0.013	gene:S
+NC_045512.2	linearraccess_turner1999	10	consistent	2	23706	23715	1	9.774298e-01	0.014	gene:S
+NC_045512.2	linearraccess_turner1999	10	consistent	3	23707	23716	1	9.759978e-01	0.015	gene:S
+NC_045512.2	linearraccess_turner1999	10	inconsistent	7	17651	17660	0	9.675362e-01	0.020	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	10	inconsistent	8	17652	17661	0	9.667741e-01	0.021	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	10	inconsistent	9	17653	17662	0	9.662720e-01	0.021	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner1999	35	all	1	29869	29903	1	1.212009e-01	1.301	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner1999	35	all	2	29868	29902	1	3.554302e-02	2.057	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner1999	35	all	3	29867	29901	1	3.233617e-02	2.115	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner1999	35	consistent	1	29869	29903	1	1.212009e-01	1.301	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner1999	35	consistent	2	29868	29902	1	3.554302e-02	2.057	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner1999	35	consistent	3	29867	29901	1	3.233617e-02	2.115	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner1999	35	inconsistent	6	8965	8999	0	4.473161e-03	3.334	gene:ORF1ab; mat_peptide:nsp4
+NC_045512.2	linearraccess_turner1999	35	inconsistent	7	8964	8998	0	4.466024e-03	3.335	gene:ORF1ab; mat_peptide:nsp4
+NC_045512.2	linearraccess_turner1999	35	inconsistent	8	29864	29898	0	2.088607e-03	3.804	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner2004	1	all	1	22312	22312	1	1.001782e+00	-0.001	gene:S
+NC_045512.2	linearraccess_turner2004	1	all	2	18861	18861	1	1.001777e+00	-0.001	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	linearraccess_turner2004	1	all	3	22311	22311	1	1.001776e+00	-0.001	gene:S
+NC_045512.2	linearraccess_turner2004	1	consistent	1	22312	22312	1	1.001782e+00	-0.001	gene:S
+NC_045512.2	linearraccess_turner2004	1	consistent	2	18861	18861	1	1.001777e+00	-0.001	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	linearraccess_turner2004	1	consistent	3	22311	22311	1	1.001776e+00	-0.001	gene:S
+NC_045512.2	linearraccess_turner2004	1	inconsistent	102	3625	3625	0	1.001521e+00	-0.001	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner2004	1	inconsistent	119	3626	3626	0	1.001496e+00	-0.001	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner2004	1	inconsistent	120	3139	3139	0	1.001496e+00	-0.001	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner2004	3	all	1	19459	19461	1	1.001732e+00	-0.001	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	linearraccess_turner2004	3	all	2	12439	12441	1	1.001692e+00	-0.001	gene:ORF1ab; mat_peptide:nsp8
+NC_045512.2	linearraccess_turner2004	3	all	3	2062	2064	1	1.001679e+00	-0.001	gene:ORF1ab; mat_peptide:nsp2
+NC_045512.2	linearraccess_turner2004	3	consistent	1	19459	19461	1	1.001732e+00	-0.001	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	linearraccess_turner2004	3	consistent	2	12439	12441	1	1.001692e+00	-0.001	gene:ORF1ab; mat_peptide:nsp8
+NC_045512.2	linearraccess_turner2004	3	consistent	3	2062	2064	1	1.001679e+00	-0.001	gene:ORF1ab; mat_peptide:nsp2
+NC_045512.2	linearraccess_turner2004	3	inconsistent	27	3625	3627	0	1.001457e+00	-0.001	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner2004	3	inconsistent	112	4318	4320	0	1.001102e+00	-0.001	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner2004	3	inconsistent	140	16539	16541	0	1.000963e+00	-0.001	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	linearraccess_turner2004	7	all	1	2691	2697	1	1.000685e+00	-0.000	gene:ORF1ab; mat_peptide:nsp2
+NC_045512.2	linearraccess_turner2004	7	all	2	2690	2696	1	1.000044e+00	-0.000	gene:ORF1ab; mat_peptide:nsp2
+NC_045512.2	linearraccess_turner2004	7	all	3	28384	28390	1	9.991267e-01	0.001	gene:N
+NC_045512.2	linearraccess_turner2004	7	consistent	1	2691	2697	1	1.000685e+00	-0.000	gene:ORF1ab; mat_peptide:nsp2
+NC_045512.2	linearraccess_turner2004	7	consistent	2	2690	2696	1	1.000044e+00	-0.000	gene:ORF1ab; mat_peptide:nsp2
+NC_045512.2	linearraccess_turner2004	7	consistent	3	28384	28390	1	9.991267e-01	0.001	gene:N
+NC_045512.2	linearraccess_turner2004	7	inconsistent	13	28992	28998	0	9.953594e-01	0.003	gene:N
+NC_045512.2	linearraccess_turner2004	7	inconsistent	15	28990	28996	0	9.948075e-01	0.003	gene:N
+NC_045512.2	linearraccess_turner2004	7	inconsistent	16	28991	28997	0	9.946329e-01	0.003	gene:N
+NC_045512.2	linearraccess_turner2004	10	all	1	28989	28998	0	9.935309e-01	0.004	gene:N
+NC_045512.2	linearraccess_turner2004	10	all	2	28990	28999	0	9.932573e-01	0.004	gene:N
+NC_045512.2	linearraccess_turner2004	10	all	3	4747	4756	1	9.851779e-01	0.009	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner2004	10	consistent	3	4747	4756	1	9.851779e-01	0.009	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner2004	10	consistent	4	23248	23257	1	9.771084e-01	0.014	gene:S
+NC_045512.2	linearraccess_turner2004	10	consistent	5	23247	23256	1	9.771078e-01	0.014	gene:S
+NC_045512.2	linearraccess_turner2004	10	inconsistent	1	28989	28998	0	9.935309e-01	0.004	gene:N
+NC_045512.2	linearraccess_turner2004	10	inconsistent	2	28990	28999	0	9.932573e-01	0.004	gene:N
+NC_045512.2	linearraccess_turner2004	10	inconsistent	19	4333	4342	0	8.919087e-01	0.071	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	linearraccess_turner2004	35	all	1	29869	29903	1	9.003355e-02	1.484	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner2004	35	all	2	21630	21664	0	6.572352e-02	1.678	gene:S
+NC_045512.2	linearraccess_turner2004	35	all	3	29868	29902	1	5.313549e-02	1.809	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner2004	35	consistent	1	29869	29903	1	9.003355e-02	1.484	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner2004	35	consistent	3	29868	29902	1	5.313549e-02	1.809	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner2004	35	consistent	4	29867	29901	1	2.929089e-02	2.176	3'UTR:3'UTR
+NC_045512.2	linearraccess_turner2004	35	inconsistent	2	21630	21664	0	6.572352e-02	1.678	gene:S
+NC_045512.2	linearraccess_turner2004	35	inconsistent	6	21628	21662	0	1.532275e-02	2.575	gene:S
+NC_045512.2	linearraccess_turner2004	35	inconsistent	8	21629	21663	0	1.106935e-02	2.776	gene:S
+NC_045512.2	raccess_window_W100	1	all	1	6667	6667	1	1.000000e+00	-0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	raccess_window_W100	1	all	2	26046	26046	1	1.000000e+00	-0.000	gene:ORF3a
+NC_045512.2	raccess_window_W100	1	all	3	26045	26045	1	1.000000e+00	-0.000	gene:ORF3a
+NC_045512.2	raccess_window_W100	1	consistent	1	6667	6667	1	1.000000e+00	-0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	raccess_window_W100	1	consistent	2	26046	26046	1	1.000000e+00	-0.000	gene:ORF3a
+NC_045512.2	raccess_window_W100	1	consistent	3	26045	26045	1	1.000000e+00	-0.000	gene:ORF3a
+NC_045512.2	raccess_window_W100	1	inconsistent	61	3627	3627	0	9.999989e-01	0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	raccess_window_W100	1	inconsistent	149	3626	3626	0	9.999906e-01	0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	raccess_window_W100	1	inconsistent	174	3625	3625	0	9.999871e-01	0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	raccess_window_W100	3	all	1	5753	5755	1	9.999999e-01	0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	raccess_window_W100	3	all	2	19459	19461	1	9.999998e-01	0.000	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	raccess_window_W100	3	all	3	12439	12441	1	9.999998e-01	0.000	gene:ORF1ab; mat_peptide:nsp8
+NC_045512.2	raccess_window_W100	3	consistent	1	5753	5755	1	9.999999e-01	0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	raccess_window_W100	3	consistent	2	19459	19461	1	9.999998e-01	0.000	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	raccess_window_W100	3	consistent	3	12439	12441	1	9.999998e-01	0.000	gene:ORF1ab; mat_peptide:nsp8
+NC_045512.2	raccess_window_W100	3	inconsistent	31	3625	3627	0	9.999857e-01	0.000	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	raccess_window_W100	3	inconsistent	112	29216	29218	0	9.997793e-01	0.000	gene:N
+NC_045512.2	raccess_window_W100	3	inconsistent	124	29217	29219	0	9.997558e-01	0.000	gene:N
+NC_045512.2	raccess_window_W100	7	all	1	28384	28390	1	9.975588e-01	0.002	gene:N
+NC_045512.2	raccess_window_W100	7	all	2	13774	13780	1	9.967455e-01	0.002	gene:ORF1ab; mat_peptide:RNA-dependent RNA polymerase
+NC_045512.2	raccess_window_W100	7	all	3	29153	29159	1	9.965074e-01	0.002	gene:N
+NC_045512.2	raccess_window_W100	7	consistent	1	28384	28390	1	9.975588e-01	0.002	gene:N
+NC_045512.2	raccess_window_W100	7	consistent	2	13774	13780	1	9.967455e-01	0.002	gene:ORF1ab; mat_peptide:RNA-dependent RNA polymerase
+NC_045512.2	raccess_window_W100	7	consistent	3	29153	29159	1	9.965074e-01	0.002	gene:N
+NC_045512.2	raccess_window_W100	7	inconsistent	13	25569	25575	0	9.873340e-01	0.008	gene:ORF3a
+NC_045512.2	raccess_window_W100	7	inconsistent	19	25570	25576	0	9.823415e-01	0.011	gene:ORF3a
+NC_045512.2	raccess_window_W100	7	inconsistent	22	25571	25577	0	9.804606e-01	0.012	gene:ORF3a
+NC_045512.2	raccess_window_W100	10	all	1	29894	29903	1	9.760632e-01	0.015	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	10	all	2	29893	29902	1	9.735132e-01	0.017	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	10	all	3	29892	29901	1	9.712536e-01	0.018	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	10	consistent	1	29894	29903	1	9.760632e-01	0.015	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	10	consistent	2	29893	29902	1	9.735132e-01	0.017	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	10	consistent	3	29892	29901	1	9.712536e-01	0.018	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	10	inconsistent	20	28990	28999	0	9.624286e-01	0.024	gene:N
+NC_045512.2	raccess_window_W100	10	inconsistent	22	28989	28998	0	9.603923e-01	0.025	gene:N
+NC_045512.2	raccess_window_W100	10	inconsistent	26	25569	25578	0	9.549451e-01	0.028	gene:ORF3a
+NC_045512.2	raccess_window_W100	35	all	1	29869	29903	1	5.503686e-01	0.368	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	35	all	2	29868	29902	1	4.274861e-01	0.524	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	35	all	3	29867	29901	1	4.191189e-01	0.536	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	35	consistent	1	29869	29903	1	5.503686e-01	0.368	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	35	consistent	2	29868	29902	1	4.274861e-01	0.524	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	35	consistent	3	29867	29901	1	4.191189e-01	0.536	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	35	inconsistent	6	29864	29898	0	3.832452e-01	0.591	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	35	inconsistent	7	29863	29897	0	3.011864e-01	0.740	3'UTR:3'UTR
+NC_045512.2	raccess_window_W100	35	inconsistent	8	29862	29896	0	2.805689e-01	0.783	3'UTR:3'UTR

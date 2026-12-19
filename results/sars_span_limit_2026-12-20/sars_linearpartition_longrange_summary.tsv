@@ -1,0 +1,7 @@
+beam	description	value
+100	LinearTurboFold pairs 5UTR SL3 (60-82) x 3UTR (29845-29868): summed bpp	0.00711
+100	same: largest single pair bpp	0.0006
+100	strongest end-to-end pair predicted by LinearPartition	49-29863 (bpp 0.5777)
+200	LinearTurboFold pairs 5UTR SL3 (60-82) x 3UTR (29845-29868): summed bpp	0.1944
+200	same: largest single pair bpp	0.01066
+200	strongest end-to-end pair predicted by LinearPartition	49-29863 (bpp 0.03365)

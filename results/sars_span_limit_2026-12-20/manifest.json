@@ -1,0 +1,49 @@
+{
+ "experiment_id": "sars-span-limit-2026-12-20",
+ "window_lengths": [
+  1,
+  3,
+  7,
+  10,
+  35
+ ],
+ "windows_total": 149464,
+ "methods": [
+  {
+   "name": "linearraccess_turner2004",
+   "span_limit": null,
+   "beam": 200,
+   "energy": "Turner 2004"
+  },
+  {
+   "name": "linearraccess_turner1999",
+   "span_limit": null,
+   "beam": 200,
+   "energy": "Turner 1999"
+  },
+  {
+   "name": "raccess_window_W100",
+   "span_limit": 100,
+   "energy": "Turner 1999"
+  }
+ ],
+ "comparisons": {
+  "spearman": "linearraccess_turner1999 against raccess_window_W100 (energy models matched)",
+  "auroc": "high accessibility against windows fully unpaired in the LinearFold MFE structure; LinearRaccess uses Turner 2004 to match LinearFold, Raccess Window uses Turner 1999, so the two AUROCs are not directly comparable"
+ },
+ "regions": {
+  "partition": [
+   "5'UTR",
+   "CDS",
+   "3'UTR",
+   "other"
+  ],
+  "rule": "a window counts in a region only if it lies entirely inside it; coding windows count once even in overlapping genes",
+  "stem_loops": "reported in addition to the partition, since they overlap it"
+ },
+ "annotation": {
+  "genes_and_mature_peptides": "NCBI Datasets annotation_report.jsonl",
+  "utrs_and_stem_loops": "GenBank feature table (efetch rettype=ft)",
+  "cross_check": "the 11 genes present in both sources must agree or the script aborts"
+ }
+}

@@ -1,0 +1,145 @@
+seq_id	method	stratum	w	n_windows	n_linearfold_accessible	median_prob_linearfold_accessible	median_prob_other	auroc_vs_linearfold
+NC_045512.2	linearraccess_turner1999	all	1	29903	10733	8.4784e-01	4.3604e-02	0.8236
+NC_045512.2	linearraccess_turner1999	5'UTR	1	265	86	8.8155e-01	5.2287e-02	0.7531
+NC_045512.2	linearraccess_turner1999	CDS	1	29260	10454	8.4968e-01	4.3107e-02	0.8252
+NC_045512.2	linearraccess_turner1999	3'UTR	1	229	131	6.7724e-01	2.0933e-01	0.6887
+NC_045512.2	linearraccess_turner1999	other	1	149	62	8.5822e-01	5.1646e-02	0.7924
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	1	28	6	7.2148e-04	3.5504e-02	0.2955
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	1	55	13	9.3577e-01	5.2793e-03	0.6154
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	1	36	12	8.6275e-01	8.4322e-02	0.8750
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	1	29	7	9.9428e-01	9.3249e-03	1.0000
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	1	41	22	6.4697e-02	6.8837e-02	0.4928
+NC_045512.2	linearraccess_turner1999	all	3	29901	5353	5.0763e-01	7.6174e-03	0.8308
+NC_045512.2	linearraccess_turner1999	5'UTR	3	263	38	2.2033e-01	6.4791e-03	0.7020
+NC_045512.2	linearraccess_turner1999	CDS	3	29240	5180	5.0672e-01	7.4909e-03	0.8320
+NC_045512.2	linearraccess_turner1999	3'UTR	3	227	88	4.8875e-01	4.5239e-02	0.7744
+NC_045512.2	linearraccess_turner1999	other	3	171	47	7.1278e-01	1.3806e-02	0.8322
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	3	26	3	1.1408e-05	4.9108e-03	0.1304
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	3	53	5	1.2586e-05	4.4967e-04	0.4167
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	3	34	4	5.3468e-01	1.8962e-02	0.8417
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	3	27	2	9.7882e-01	4.4475e-03	1.0000
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	3	39	11	1.6131e-03	4.2096e-04	0.5942
+NC_045512.2	linearraccess_turner1999	all	7	29897	1408	9.9386e-02	2.9671e-04	0.8385
+NC_045512.2	linearraccess_turner1999	5'UTR	7	259	4	1.8770e-08	2.1871e-04	0.3255
+NC_045512.2	linearraccess_turner1999	CDS	7	29198	1336	9.2328e-02	2.8647e-04	0.8363
+NC_045512.2	linearraccess_turner1999	3'UTR	7	223	50	8.7484e-01	3.7527e-03	0.9153
+NC_045512.2	linearraccess_turner1999	other	7	217	18	6.4431e-01	1.0236e-03	0.8654
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	7	22	0	NA	2.8862e-06	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	7	49	0	NA	9.0089e-06	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	7	30	0	NA	9.7437e-04	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	7	23	0	NA	5.6389e-04	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	7	35	0	NA	6.5092e-05	NA
+NC_045512.2	linearraccess_turner1999	all	10	29894	590	3.5726e-02	3.0586e-05	0.8572
+NC_045512.2	linearraccess_turner1999	5'UTR	10	256	0	NA	2.3259e-05	NA
+NC_045512.2	linearraccess_turner1999	CDS	10	29165	546	2.7218e-02	2.9502e-05	0.8491
+NC_045512.2	linearraccess_turner1999	3'UTR	10	220	39	8.6539e-01	5.7079e-04	0.9660
+NC_045512.2	linearraccess_turner1999	other	10	253	5	5.3623e-01	1.4133e-04	0.8637
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	10	19	0	NA	9.6372e-08	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	10	46	0	NA	2.8895e-07	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	10	27	0	NA	1.2116e-04	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	10	20	0	NA	5.4999e-05	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	10	32	0	NA	3.1744e-06	NA
+NC_045512.2	linearraccess_turner1999	all	35	29869	5	3.2336e-02	1.5206e-12	1.0000
+NC_045512.2	linearraccess_turner1999	5'UTR	35	231	0	NA	1.5293e-12	NA
+NC_045512.2	linearraccess_turner1999	CDS	35	28890	0	NA	1.4771e-12	NA
+NC_045512.2	linearraccess_turner1999	3'UTR	35	195	5	3.2336e-02	1.4566e-10	1.0000
+NC_045512.2	linearraccess_turner1999	other	35	553	0	NA	1.6874e-12	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	35	21	0	NA	3.9358e-15	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	35	2	0	NA	5.1843e-10	NA
+NC_045512.2	linearraccess_turner1999	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	35	7	0	NA	1.0826e-13	NA
+NC_045512.2	linearraccess_turner2004	all	1	29903	10733	8.9646e-01	3.7669e-02	0.8964
+NC_045512.2	linearraccess_turner2004	5'UTR	1	265	86	9.1992e-01	3.5215e-02	0.9762
+NC_045512.2	linearraccess_turner2004	CDS	1	29260	10454	8.9691e-01	3.7157e-02	0.8963
+NC_045512.2	linearraccess_turner2004	3'UTR	1	229	131	6.5287e-01	3.3026e-01	0.7010
+NC_045512.2	linearraccess_turner2004	other	1	149	62	9.5497e-01	1.7222e-02	0.9231
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	1	28	6	4.5740e-01	6.4163e-02	0.7879
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	1	55	13	8.8631e-01	3.1979e-02	0.9212
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	1	36	12	8.7163e-01	7.2156e-02	0.9896
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	1	29	7	1.0001e+00	5.4760e-03	1.0000
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	1	41	22	4.0803e-01	4.0416e-01	0.4617
+NC_045512.2	linearraccess_turner2004	all	3	29901	5353	6.9997e-01	8.0628e-03	0.9021
+NC_045512.2	linearraccess_turner2004	5'UTR	3	263	38	8.5500e-01	6.0378e-03	0.9946
+NC_045512.2	linearraccess_turner2004	CDS	3	29240	5180	6.9992e-01	7.9763e-03	0.9021
+NC_045512.2	linearraccess_turner2004	3'UTR	3	227	88	3.5763e-01	1.3994e-01	0.7419
+NC_045512.2	linearraccess_turner2004	other	3	171	47	8.7095e-01	5.9653e-03	0.9101
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	3	26	3	5.9066e-02	2.7819e-02	0.9420
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	3	53	5	8.2237e-01	9.3617e-03	0.9375
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	3	34	4	8.2535e-01	4.7453e-02	1.0000
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	3	27	2	9.9990e-01	1.7009e-03	1.0000
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	3	39	11	2.5336e-02	1.0472e-01	0.4058
+NC_045512.2	linearraccess_turner2004	all	7	29897	1408	3.6252e-01	4.4577e-04	0.9168
+NC_045512.2	linearraccess_turner2004	5'UTR	7	259	4	3.2365e-01	5.0567e-04	1.0000
+NC_045512.2	linearraccess_turner2004	CDS	7	29198	1336	3.5986e-01	4.3230e-04	0.9147
+NC_045512.2	linearraccess_turner2004	3'UTR	7	223	50	8.7982e-01	5.4748e-03	0.9098
+NC_045512.2	linearraccess_turner2004	other	7	217	18	6.3294e-01	4.1414e-04	0.9718
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	7	22	0	NA	3.5306e-03	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	7	49	0	NA	1.4171e-04	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	7	30	0	NA	5.4250e-04	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	7	23	0	NA	4.1684e-05	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	7	35	0	NA	1.8513e-03	NA
+NC_045512.2	linearraccess_turner2004	all	10	29894	590	2.6036e-01	6.2691e-05	0.9320
+NC_045512.2	linearraccess_turner2004	5'UTR	10	256	0	NA	4.5272e-05	NA
+NC_045512.2	linearraccess_turner2004	CDS	10	29165	546	2.5516e-01	6.0151e-05	0.9293
+NC_045512.2	linearraccess_turner2004	3'UTR	10	220	39	8.5011e-01	1.3256e-03	0.9365
+NC_045512.2	linearraccess_turner2004	other	10	253	5	6.3100e-01	1.4386e-04	0.9790
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	10	19	0	NA	4.6389e-05	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	10	46	0	NA	1.3890e-05	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	10	27	0	NA	3.4987e-05	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	10	20	0	NA	3.1186e-06	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	10	32	0	NA	3.4646e-04	NA
+NC_045512.2	linearraccess_turner2004	all	35	29869	5	2.9291e-02	8.5140e-12	1.0000
+NC_045512.2	linearraccess_turner2004	5'UTR	35	231	0	NA	8.0414e-12	NA
+NC_045512.2	linearraccess_turner2004	CDS	35	28890	0	NA	7.8920e-12	NA
+NC_045512.2	linearraccess_turner2004	3'UTR	35	195	5	2.9291e-02	3.9619e-09	1.0000
+NC_045512.2	linearraccess_turner2004	other	35	553	0	NA	2.3374e-10	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	35	21	0	NA	8.6202e-12	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	35	2	0	NA	2.7853e-13	NA
+NC_045512.2	linearraccess_turner2004	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	35	7	0	NA	4.0644e-10	NA
+NC_045512.2	raccess_window_W100	all	1	29903	10733	8.6539e-01	7.6082e-02	0.8818
+NC_045512.2	raccess_window_W100	5'UTR	1	265	86	9.5021e-01	4.8814e-02	0.8939
+NC_045512.2	raccess_window_W100	CDS	1	29260	10454	8.6543e-01	7.5720e-02	0.8824
+NC_045512.2	raccess_window_W100	3'UTR	1	229	131	7.8806e-01	2.7901e-01	0.7961
+NC_045512.2	raccess_window_W100	other	1	149	62	7.5410e-01	6.6889e-02	0.8406
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	1	28	6	2.1259e-01	4.7453e-01	0.3712
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	1	55	13	9.2774e-01	6.2569e-02	0.8132
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	1	36	12	9.1883e-01	5.1174e-02	0.9201
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	1	29	7	9.9475e-01	9.5304e-03	1.0000
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	1	41	22	8.7615e-01	1.5649e-01	0.9067
+NC_045512.2	raccess_window_W100	all	3	29901	5353	6.2584e-01	1.9758e-02	0.8916
+NC_045512.2	raccess_window_W100	5'UTR	3	263	38	7.8900e-01	8.4762e-03	0.9357
+NC_045512.2	raccess_window_W100	CDS	3	29240	5180	6.2469e-01	1.9626e-02	0.8914
+NC_045512.2	raccess_window_W100	3'UTR	3	227	88	6.9239e-01	9.7250e-02	0.8681
+NC_045512.2	raccess_window_W100	other	3	171	47	6.1576e-01	1.7057e-02	0.8643
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	3	26	3	2.0128e-01	7.8853e-02	0.6522
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	3	53	5	2.0243e-01	1.3002e-02	0.8500
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	3	34	4	6.5409e-01	2.6590e-02	0.9000
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	3	27	2	9.7900e-01	4.3307e-03	1.0000
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	3	39	11	7.5873e-01	8.1125e-02	0.8052
+NC_045512.2	raccess_window_W100	all	7	29897	1408	2.6450e-01	1.3786e-03	0.9042
+NC_045512.2	raccess_window_W100	5'UTR	7	259	4	3.5973e-01	5.7267e-04	0.9745
+NC_045512.2	raccess_window_W100	CDS	7	29198	1336	2.5185e-01	1.3625e-03	0.9018
+NC_045512.2	raccess_window_W100	3'UTR	7	223	50	9.6683e-01	9.2976e-03	0.9363
+NC_045512.2	raccess_window_W100	other	7	217	18	4.5575e-01	1.0429e-03	0.9405
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	7	22	0	NA	6.6382e-03	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	7	49	0	NA	2.8878e-04	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	7	30	0	NA	1.3487e-03	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	7	23	0	NA	3.9279e-04	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	7	35	0	NA	3.8732e-03	NA
+NC_045512.2	raccess_window_W100	all	10	29894	590	1.6826e-01	2.1744e-04	0.9223
+NC_045512.2	raccess_window_W100	5'UTR	10	256	0	NA	8.5112e-05	NA
+NC_045512.2	raccess_window_W100	CDS	10	29165	546	1.4291e-01	2.1131e-04	0.9185
+NC_045512.2	raccess_window_W100	3'UTR	10	220	39	9.6151e-01	2.6221e-03	0.9700
+NC_045512.2	raccess_window_W100	other	10	253	5	5.2782e-01	3.2758e-04	0.9669
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 1	10	19	0	NA	1.5728e-04	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	10	46	0	NA	3.5322e-05	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	10	27	0	NA	1.6327e-04	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 2	10	20	0	NA	4.6040e-05	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	10	32	0	NA	6.8409e-04	NA
+NC_045512.2	raccess_window_W100	all	35	29869	5	4.1912e-01	2.6415e-10	1.0000
+NC_045512.2	raccess_window_W100	5'UTR	35	231	0	NA	6.1524e-11	NA
+NC_045512.2	raccess_window_W100	CDS	35	28890	0	NA	2.4683e-10	NA
+NC_045512.2	raccess_window_W100	3'UTR	35	195	5	4.1912e-01	2.2486e-08	1.0000
+NC_045512.2	raccess_window_W100	other	35	553	0	NA	1.1501e-09	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus frameshifting stimulation element stem-loop 2	35	21	0	NA	1.6434e-11	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' UTR pseudoknot stem-loop 1	35	2	0	NA	2.8967e-10	NA
+NC_045512.2	raccess_window_W100	stem_loop:Coronavirus 3' stem-loop II-like motif (s2m)	35	7	0	NA	4.6754e-09	NA

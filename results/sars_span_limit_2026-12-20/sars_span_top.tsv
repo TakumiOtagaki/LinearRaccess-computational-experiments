@@ -1,0 +1,51 @@
+seq_id	w	direction	start	end	rank_move	rank_linearraccess	rank_raccess_window	opening_energy_linearraccess	opening_energy_raccess_window	energy_diff_kcal_mol	regions
+NC_045512.2	1	more_accessible_without_span_limit	22595	22595	27980	488	28468	0.000	4.260	-4.260	gene:S
+NC_045512.2	1	more_accessible_without_span_limit	17546	17546	25517	3024	28541	0.009	4.298	-4.290	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	1	more_accessible_without_span_limit	11494	11494	25357	2926	28283	0.008	4.165	-4.157	gene:ORF1ab; mat_peptide:nsp6
+NC_045512.2	1	more_accessible_without_span_limit	18440	18440	25083	1561	26644	0.001	3.463	-3.461	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	1	more_accessible_without_span_limit	18441	18441	24988	1644	26632	0.002	3.457	-3.455	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	1	less_accessible_without_span_limit	18859	18859	-26984	28860	1876	5.048	0.003	5.044	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	1	less_accessible_without_span_limit	26907	26907	-26926	28454	1528	4.671	0.002	4.669	gene:M
+NC_045512.2	1	less_accessible_without_span_limit	13407	13407	-26411	29358	2947	5.685	0.011	5.674	gene:ORF1ab; mat_peptide:nsp10
+NC_045512.2	1	less_accessible_without_span_limit	18860	18860	-26403	28569	2166	4.754	0.005	4.749	gene:ORF1ab; mat_peptide:3'-to-5' exonuclease
+NC_045512.2	1	less_accessible_without_span_limit	26135	26135	-26359	29441	3082	5.803	0.013	5.790	gene:ORF3a
+NC_045512.2	3	more_accessible_without_span_limit	1300	1302	25973	1675	27648	0.056	5.614	-5.558	gene:ORF1ab; mat_peptide:nsp2
+NC_045512.2	3	more_accessible_without_span_limit	13342	13344	25954	2481	28435	0.134	6.241	-6.107	gene:ORF1ab; mat_peptide:nsp10
+NC_045512.2	3	more_accessible_without_span_limit	17546	17548	25642	2239	27881	0.107	5.780	-5.674	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	3	more_accessible_without_span_limit	5005	5007	24755	3510	28265	0.290	6.085	-5.795	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	3	more_accessible_without_span_limit	1299	1301	24666	3953	28619	0.374	6.423	-6.049	gene:ORF1ab; mat_peptide:nsp2
+NC_045512.2	3	less_accessible_without_span_limit	26133	26135	-28194	29202	1008	8.283	0.021	8.262	gene:ORF3a
+NC_045512.2	3	less_accessible_without_span_limit	26134	26136	-28144	29040	896	8.033	0.015	8.018	gene:ORF3a
+NC_045512.2	3	less_accessible_without_span_limit	26135	26137	-27750	28630	880	7.487	0.014	7.473	gene:ORF3a
+NC_045512.2	3	less_accessible_without_span_limit	11662	11664	-27642	29241	1599	8.363	0.061	8.302	gene:ORF1ab; mat_peptide:nsp6
+NC_045512.2	3	less_accessible_without_span_limit	13406	13408	-27168	27965	797	6.867	0.011	6.855	gene:ORF1ab; mat_peptide:nsp10
+NC_045512.2	7	more_accessible_without_span_limit	3643	3649	27176	1557	28733	1.066	9.408	-8.342	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	7	more_accessible_without_span_limit	3644	3650	26553	1558	28111	1.066	8.626	-7.560	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	7	more_accessible_without_span_limit	3642	3648	26308	2903	29211	1.630	10.216	-8.585	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	7	more_accessible_without_span_limit	4069	4075	25426	1702	27128	1.142	7.834	-6.692	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	7	more_accessible_without_span_limit	26195	26201	24992	567	25559	0.321	6.990	-6.669	gene:ORF3a
+NC_045512.2	7	less_accessible_without_span_limit	26376	26382	-28359	28928	569	11.152	0.329	10.823	gene:E
+NC_045512.2	7	less_accessible_without_span_limit	221	227	-27792	28993	1201	11.268	0.631	10.637	5'UTR:5'UTR
+NC_045512.2	7	less_accessible_without_span_limit	220	226	-27704	28903	1199	11.119	0.630	10.490	5'UTR:5'UTR
+NC_045512.2	7	less_accessible_without_span_limit	26356	26362	-27524	28603	1079	10.692	0.564	10.128	gene:E
+NC_045512.2	7	less_accessible_without_span_limit	219	225	-27485	28724	1239	10.842	0.651	10.191	5'UTR:5'UTR
+NC_045512.2	10	more_accessible_without_span_limit	3641	3650	26841	2403	29244	2.454	12.113	-9.659	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	10	more_accessible_without_span_limit	20839	20848	26272	2569	28841	2.551	11.262	-8.711	gene:ORF1ab; mat_peptide:2'-O-ribose methyltransferase
+NC_045512.2	10	more_accessible_without_span_limit	26910	26919	25431	2158	27589	2.324	9.782	-7.457	gene:M
+NC_045512.2	10	more_accessible_without_span_limit	26072	26081	25249	1797	27046	2.121	9.361	-7.240	gene:ORF3a
+NC_045512.2	10	more_accessible_without_span_limit	26071	26080	25087	1795	26882	2.120	9.247	-7.127	gene:ORF3a
+NC_045512.2	10	less_accessible_without_span_limit	26355	26364	-27967	28771	804	13.061	1.002	12.059	gene:E
+NC_045512.2	10	less_accessible_without_span_limit	26354	26363	-27600	28390	790	12.436	0.992	11.444	gene:E
+NC_045512.2	10	less_accessible_without_span_limit	9904	9913	-27586	28348	762	12.380	0.977	11.403	gene:ORF1ab; mat_peptide:nsp4
+NC_045512.2	10	less_accessible_without_span_limit	16375	16384	-27541	28920	1379	13.350	1.341	12.009	gene:ORF1ab; mat_peptide:helicase
+NC_045512.2	10	less_accessible_without_span_limit	7541	7550	-27445	28765	1320	13.042	1.307	11.735	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	35	more_accessible_without_span_limit	3641	3675	26032	1357	27389	9.842	20.041	-10.199	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	35	more_accessible_without_span_limit	3642	3676	24448	875	25323	9.228	18.086	-8.858	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	35	more_accessible_without_span_limit	3011	3045	24323	4057	28380	11.958	21.392	-9.434	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	35	more_accessible_without_span_limit	3012	3046	24308	4054	28362	11.957	21.368	-9.411	gene:ORF1ab; mat_peptide:nsp3
+NC_045512.2	35	more_accessible_without_span_limit	26073	26107	24304	1689	25993	10.227	18.558	-8.332	gene:ORF3a
+NC_045512.2	35	less_accessible_without_span_limit	27365	27399	-29429	29586	157	31.159	4.718	26.441	gene:ORF6; gene:ORF7a
+NC_045512.2	35	less_accessible_without_span_limit	27364	27398	-29387	29548	161	30.980	4.730	26.250	gene:ORF6; gene:ORF7a
+NC_045512.2	35	less_accessible_without_span_limit	27363	27397	-29335	29547	212	30.978	5.044	25.934	gene:ORF6; gene:ORF7a
+NC_045512.2	35	less_accessible_without_span_limit	27362	27396	-29174	29544	370	30.974	5.948	25.025	gene:ORF6; gene:ORF7a
+NC_045512.2	35	less_accessible_without_span_limit	27359	27393	-29060	29460	400	30.304	6.081	24.223	gene:ORF6
